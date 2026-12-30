@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.2-tradutor",
-  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.2-tradutor.apk",
-  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.2-tradutor-source.zip",
-  "notes": "Pressão longa em Traduzir inverte a direção e abre logo a barra de tradução. Toque curto abre/fecha a barra."
+  "versionCode": 7,
+  "versionName": "0.3.3-tradutor",
+  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.3-tradutor.apk",
+  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.3-tradutor-source.zip",
+  "notes": "Barra de tradução com as cores do tema do teclado (texto legível). Pressão longa em Traduzir inverte e abre a barra."
 }
