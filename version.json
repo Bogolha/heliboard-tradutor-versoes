@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.1-tradutor",
-  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.1-tradutor.apk",
-  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.1-tradutor-source.zip",
-  "notes": "A tradução aparece ao vivo diretamente no campo da app, como no Gboard; Concluir termina a palavra e fixa a tradução completa. Barra com aspeto do tema do teclado."
+  "versionCode": 6,
+  "versionName": "0.3.2-tradutor",
+  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.2-tradutor.apk",
+  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.2-tradutor-source.zip",
+  "notes": "Pressão longa em Traduzir inverte a direção e abre logo a barra de tradução. Toque curto abre/fecha a barra."
 }
