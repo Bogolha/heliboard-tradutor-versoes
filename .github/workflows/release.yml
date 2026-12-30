@@ -1,0 +1,35 @@
+name: Publish GitHub Release
+
+on:
+  push:
+    paths:
+      - 'version.json'
+      - 'releases/*.apk'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release from version.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(python3 -c "import json;print(json.load(open('version.json'))['versionName'])")
+          NOTES=$(python3 -c "import json;print(json.load(open('version.json')).get('notes',''))")
+          TAG="v$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists."
+            exit 0
+          fi
+          gh release create "$TAG" \
+            "releases/HeliBoardTradutor-$VERSION.apk" \
+            "releases/HeliBoardTradutor-$VERSION-source.zip" \
+            --title "HeliBoard Tradutor $VERSION" \
+            --notes "$NOTES
+
+          Instala por cima da versão anterior, mantendo as definições. O ZIP é o código-fonte correspondente (GPL-3.0)."

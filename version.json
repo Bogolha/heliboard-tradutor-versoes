@@ -3,5 +3,6 @@
   "versionName": "0.2.0-tradutor",
   "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.2.0-tradutor.apk",
   "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.2.0-tradutor-source.zip",
-  "notes": "Verificações de atualização (Tradutor e HeliBoard original) em Definições > Sobre; sem números de depuração nas sugestões."
+  "notes": "Verificações de atualização (Tradutor e HeliBoard original) em Definições > Sobre; sem números de depuração nas sugestões.",
+  "releaseUrl": "https://github.com/Bogolha/heliboard-tradutor-versoes/releases/latest"
 }
