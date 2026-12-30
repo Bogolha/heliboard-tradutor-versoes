@@ -1,8 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2.0-tradutor",
-  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.2.0-tradutor.apk",
-  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.2.0-tradutor-source.zip",
-  "notes": "Verificações de atualização (Tradutor e HeliBoard original) em Definições > Sobre; sem números de depuração nas sugestões.",
-  "releaseUrl": "https://github.com/Bogolha/heliboard-tradutor-versoes/releases/latest"
+  "versionCode": 4,
+  "versionName": "0.3.0-tradutor",
+  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.0-tradutor.apk",
+  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.0-tradutor-source.zip",
+  "notes": "Barra de tradução estilo Gboard: escreve na barra e vê a tradução ao vivo, depois Inserir. Atualizações do Tradutor automáticas (a oficial continua manual, com aviso)."
 }
