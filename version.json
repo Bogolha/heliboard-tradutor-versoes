@@ -1,7 +1,7 @@
 {
-  "versionCode": 430109,
-  "versionName": "0.3.5-tradutor",
-  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.5-tradutor.apk",
-  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.5-tradutor-source.zip",
-  "notes": "Português (Portugal) fixo: migra pt-BR para pt-PT e deixa de reverter a cada atualização."
+  "versionCode": 430110,
+  "versionName": "0.3.6-tradutor",
+  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.6-tradutor.apk",
+  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.6-tradutor-source.zip",
+  "notes": "Toques na barra de tradução (✕, ⇄, Concluir, palavra) já não atravessam para a app por baixo."
 }
