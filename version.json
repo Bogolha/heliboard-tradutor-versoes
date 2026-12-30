@@ -1,7 +1,7 @@
 {
-  "versionCode": 430112,
-  "versionName": "0.3.8-tradutor",
-  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.8-tradutor.apk",
-  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.8-tradutor-source.zip",
-  "notes": "Concluir insere a tradução mesmo quando o campo não mostrou a pré-visualização ao vivo."
+  "versionCode": 430113,
+  "versionName": "0.3.9-tradutor",
+  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.9-tradutor.apk",
+  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.9-tradutor-source.zip",
+  "notes": "Botão copiar tradução (pressão longa copia origem/tradução), microfone na barra para ditar o texto a traduzir, e Concluir substitui o original mesmo sem pré-visualização."
 }
