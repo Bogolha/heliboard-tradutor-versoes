@@ -1,7 +1,7 @@
 {
-  "versionCode": 430116,
-  "versionName": "0.3.12-tradutor",
-  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.12-tradutor.apk",
-  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.12-tradutor-source.zip",
-  "notes": "Emojis (barra inferior e pesquisa) e correção de falha ao arrancar vista no registo de 1 de janeiro."
+  "versionCode": 430117,
+  "versionName": "0.3.13-tradutor",
+  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.13-tradutor.apk",
+  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.13-tradutor-source.zip",
+  "notes": "Emojis: barra inferior ainda mais levantada acima da barra do sistema."
 }
