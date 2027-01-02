@@ -1,7 +1,7 @@
 {
-  "versionCode": 430114,
-  "versionName": "0.3.10-tradutor",
-  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.10-tradutor.apk",
-  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.10-tradutor-source.zip",
-  "notes": "Correção de falhas: janela do teclado ainda não ligada ao mudar de configuração já não fecha o teclado."
+  "versionCode": 430115,
+  "versionName": "0.3.11-tradutor",
+  "apkUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.11-tradutor.apk",
+  "sourceUrl": "https://raw.githubusercontent.com/Bogolha/heliboard-tradutor-versoes/main/releases/HeliBoardTradutor-0.3.11-tradutor-source.zip",
+  "notes": "Emojis: barra inferior (ABC/espaço/apagar) acima da barra do sistema e botão de pesquisa de emojis sempre visível."
 }
